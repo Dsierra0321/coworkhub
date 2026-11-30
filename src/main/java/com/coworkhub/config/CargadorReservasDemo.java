@@ -30,6 +30,7 @@ import com.coworkhub.negocio.service.CalculadoraCostoReserva;
 // Se guardan directamente con los repositorios —sin pasar por ServicioReservas— porque algunas están en el
 // pasado, y el servicio lo rechazaría (RN-03).
 @Component
+@org.springframework.core.annotation.Order(0)
 public class CargadorReservasDemo implements CommandLineRunner {
 
     private static final Logger log = LoggerFactory.getLogger(CargadorReservasDemo.class);
